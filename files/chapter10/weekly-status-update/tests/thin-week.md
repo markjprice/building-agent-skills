@@ -1,0 +1,3 @@
+- release went fine
+- budget ok
+- more next week
